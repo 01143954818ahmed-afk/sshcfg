@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 13,
   "servers": [
     {
       "name": "Try 500",
@@ -33,7 +33,71 @@
           "path": "/?Telegram---@elproofteam---@elproofteam---@elproofteam---@elproofteam"
         }
       },
-      "tag": "http://t.me/elproof_eg"
+      "tag": "https://t.me/AhmedTeam1"
+    },
+    {
+      "name": "Try 300",
+      "mux": { "enabled": false },
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "167.17.70.66",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "",
+                "id": "364D2D52-E61E-4E52-80EC-2BC6BDF15349",
+                "level": 8
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": true,
+          "serverName": "uatretail.alinma.com"
+        },
+        "wsSettings": {
+          "headers": { "Host": "167.17.70.66" },
+          "path": "/700gvl"
+        }
+      },
+      "tag": "https://t.me/AhmedTeam1"
+    },
+    {
+      "name": "We up",
+      "mux": { "enabled": false },
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "elproof-protocol.duckdns.org",
+            "port": 1234,
+            "users": [
+              {
+                "alterId": 0,
+                "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+                "level": 8,
+                "security": "aes-128-gcm"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": true,
+          "serverName": "tansiq.mod.gov.eg"
+        }
+      },
+      "tag": "https://t.me/AhmedTeam1"
     }
   ]
 }
