@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "servers": [
     {
       "name": "500 Etisalat 🇪🇬",
@@ -30,7 +30,7 @@
           "allowInsecure": true
         },
         "wsSettings": {
-          "path": "\/?@elproofteam---@elproofteam---@elproofteam---@elproofteam---@elproofteam",
+          "path": "/?@elproofteam---@elproofteam---@elproofteam---@elproofteam---@elproofteam",
           "headers": {
             "Host": "moss.gov.eg"
           }
@@ -44,6 +44,17 @@
       "user": "listvpn.net-AhmedTeam1",
       "password": "AhmedTeam1",
       "sni": "Etisalat.eg"
+    },
+    {
+      "name": "Payload try",
+      "type": "payload",
+      "host": "fr2.comnpmjs.com",
+      "port": 80,
+      "user": "sshmax-ahmedteam1",
+      "password": "ahmedteam1",
+      "remoteProxy": "moss.gov.eg:80@AhmedTeam1",
+      "payload": "GET /cdn-cgi/trace HTTP/1.1[crlf]Host: Www.speedtest.net[crlf]Connection: Keep-Alive[crlf][crlf]GET-RAY / HTTP/1.1[crlf]Host: [host] [crlf]Upgrade: websocket   [crlf][crlf]",
+      "tls": false
     }
   ]
 }
