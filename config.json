@@ -1,21 +1,20 @@
 {
-  "version": 10,
+  "version": 11,
   "servers": [
     {
-      "name": "500 Etisalat 🇪🇬",
-      "mux": {
-        "enabled": false
-      },
+      "name": "Try 500",
+      "mux": { "enabled": false },
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
             "address": "moss.gov.eg",
-            "port": 443,
+            "port": 2053,
             "users": [
               {
                 "encryption": "none",
-                "id": "53bbdad4-2f4e-45db-8df4-fa491a6a7227",
+                "flow": "",
+                "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
                 "level": 8
               }
             ]
@@ -26,35 +25,15 @@
         "network": "ws",
         "security": "tls",
         "tlsSettings": {
-          "serverName": "moss.gov.eg",
-          "allowInsecure": true
+          "allowInsecure": true,
+          "serverName": "farsnewsir.pages.dev"
         },
         "wsSettings": {
-          "path": "/?@elproofteam---@elproofteam---@elproofteam---@elproofteam---@elproofteam",
-          "headers": {
-            "Host": "moss.gov.eg"
-          }
+          "headers": { "Host": "farsnewsir.pages.dev" },
+          "path": "/?Telegram---@elproofteam---@elproofteam---@elproofteam---@elproofteam"
         }
-      }
-    },
-    {
-      "name": "300 Etisalat 🇪🇬",
-      "host": "51.210.183.106",
-      "port": 443,
-      "user": "listvpn.net-AhmedTeam1",
-      "password": "AhmedTeam1",
-      "sni": "Etisalat.eg"
-    },
-    {
-      "name": "Payload try",
-      "type": "payload",
-      "host": "fr2.comnpmjs.com",
-      "port": 80,
-      "user": "sshmax-ahmedteam1",
-      "password": "ahmedteam1",
-      "remoteProxy": "moss.gov.eg:80@AhmedTeam1",
-      "payload": "GET /cdn-cgi/trace HTTP/1.1[crlf]Host: Www.speedtest.net[crlf]Connection: Keep-Alive[crlf][crlf]GET-RAY / HTTP/1.1[crlf]Host: [host] [crlf]Upgrade: websocket   [crlf][crlf]",
-      "tls": false
+      },
+      "tag": "http://t.me/elproof_eg"
     }
   ]
 }
