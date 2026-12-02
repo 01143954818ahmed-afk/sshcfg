@@ -3,7 +3,9 @@
   "servers": [
     {
       "name": "Try 500",
-      "mux": { "enabled": false },
+      "mux": {
+        "enabled": false
+      },
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -29,15 +31,19 @@
           "serverName": "farsnewsir.pages.dev"
         },
         "wsSettings": {
-          "headers": { "Host": "farsnewsir.pages.dev" },
+          "headers": {
+            "Host": "farsnewsir.pages.dev"
+          },
           "path": "/?Telegram---@elproofteam---@elproofteam---@elproofteam---@elproofteam"
         }
       },
-      "tag": "https://t.me/AhmedTeam1"
+      "tag": "http://t.me/elproof_eg"
     },
     {
       "name": "Try 300",
-      "mux": { "enabled": false },
+      "mux": {
+        "enabled": false
+      },
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -63,15 +69,19 @@
           "serverName": "uatretail.alinma.com"
         },
         "wsSettings": {
-          "headers": { "Host": "167.17.70.66" },
+          "headers": {
+            "Host": "167.17.70.66"
+          },
           "path": "/700gvl"
         }
       },
-      "tag": "https://t.me/AhmedTeam1"
+      "tag": "http://t.me/elproof_eg"
     },
     {
       "name": "We up",
-      "mux": { "enabled": false },
+      "mux": {
+        "enabled": false
+      },
       "protocol": "vmess",
       "settings": {
         "vnext": [
@@ -97,7 +107,7 @@
           "serverName": "tansiq.mod.gov.eg"
         }
       },
-      "tag": "https://t.me/AhmedTeam1"
+      "tag": "http://t.me/elproof_eg"
     }
   ]
 }
