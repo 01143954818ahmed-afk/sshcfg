@@ -1,8 +1,8 @@
 {
-  "version": 13,
+  "version": 15,
   "servers": [
     {
-      "name": "Try 500",
+      "name": "500 ميجا خطوط إتصالات 🇪🇬 𝐀𝐡𝐦𝐞𝐝 ♕",
       "mux": {
         "enabled": false
       },
@@ -40,7 +40,7 @@
       "tag": "http://t.me/elproof_eg"
     },
     {
-      "name": "Try 300",
+      "name": "300 ميجا خطوط إتصالات 🇪🇬 𝐀𝐡𝐦𝐞𝐝 ♕",
       "mux": {
         "enabled": false
       },
@@ -78,7 +78,7 @@
       "tag": "http://t.me/elproof_eg"
     },
     {
-      "name": "We up",
+      "name": "رفع راوتر وي 🇪🇬 𝐀𝐡𝐦𝐞𝐝 ♕",
       "mux": {
         "enabled": false
       },
@@ -105,6 +105,70 @@
         "tlsSettings": {
           "allowInsecure": true,
           "serverName": "tansiq.mod.gov.eg"
+        }
+      },
+      "tag": "http://t.me/elproof_eg"
+    },
+    {
+      "name": "رفع راوتر إتصالات 🇪🇬 𝐀𝐡𝐦𝐞𝐝 ♕",
+      "mux": {
+        "enabled": false
+      },
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "elproof-protocol.duckdns.org",
+            "port": 1234,
+            "users": [
+              {
+                "alterId": 0,
+                "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+                "level": 8,
+                "security": "aes-128-gcm"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": true,
+          "serverName": "speedtest.vodafone.de"
+        }
+      },
+      "tag": "https://t.me/AhmedTeam1"
+    },
+    {
+      "name": "تحويل جيجات البلايستيشن 🇪🇬 𝐀𝐡𝐦𝐞𝐝 ♕",
+      "mux": {
+        "enabled": false
+      },
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "page-online-302.duckdns.org",
+            "port": 1234,
+            "users": [
+              {
+                "alterId": 0,
+                "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+                "level": 8,
+                "security": "aes-128-gcm"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": true,
+          "serverName": "payments.zynga.com"
         }
       },
       "tag": "http://t.me/elproof_eg"
