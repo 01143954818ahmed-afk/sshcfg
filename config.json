@@ -2,7 +2,7 @@
   "version": 15,
   "servers": [
     {
-      "name": "500 ميجا خطوط إتصالات 🇪🇬 𝐀𝐡𝐦𝐞𝐝 ♕",
+      "name": "500 ميجا خطوط إتصالات 🇪🇬",
       "mux": {
         "enabled": false
       },
@@ -40,7 +40,7 @@
       "tag": "http://t.me/elproof_eg"
     },
     {
-      "name": "300 ميجا خطوط إتصالات 🇪🇬 𝐀𝐡𝐦𝐞𝐝 ♕",
+      "name": "300 ميجا خطوط إتصالات 🇪🇬",
       "mux": {
         "enabled": false
       },
@@ -78,7 +78,7 @@
       "tag": "http://t.me/elproof_eg"
     },
     {
-      "name": "رفع راوتر وي 🇪🇬 𝐀𝐡𝐦𝐞𝐝 ♕",
+      "name": "رفع راوتر وي 🇪🇬",
       "mux": {
         "enabled": false
       },
@@ -110,7 +110,7 @@
       "tag": "http://t.me/elproof_eg"
     },
     {
-      "name": "رفع راوتر إتصالات 🇪🇬 𝐀𝐡𝐦𝐞𝐝 ♕",
+      "name": "رفع راوتر إتصالات 🇪🇬",
       "mux": {
         "enabled": false
       },
@@ -142,7 +142,7 @@
       "tag": "https://t.me/AhmedTeam1"
     },
     {
-      "name": "تحويل جيجات البلايستيشن 🇪🇬 𝐀𝐡𝐦𝐞𝐝 ♕",
+      "name": "تحويل جيجات البلايستيشن 🇪🇬",
       "mux": {
         "enabled": false
       },
