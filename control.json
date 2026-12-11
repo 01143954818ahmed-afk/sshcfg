@@ -1,6 +1,6 @@
 {
   "maintenance": {
-    "on": true,
+    "on": false,
     "message": ""
   },
   "latest": {
@@ -8,7 +8,7 @@
     "versionName": "24.0",
     "apkUrl": "",
     "changelog": "",
-    "force": false
+    "force": true
   },
   "notice": {
     "id": 1,
