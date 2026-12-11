@@ -1,6 +1,6 @@
 {
   "maintenance": {
-    "on": true,
+    "on": false,
     "message": "التطبيق متوقف مؤقتًا للصيانة. هنرجع قريب إن شاء الله."
   },
   "latest": {
