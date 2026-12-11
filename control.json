@@ -1,6 +1,6 @@
 {
   "maintenance": {
-    "on": false,
+    "on": true,
     "message": ""
   },
   "latest": {
