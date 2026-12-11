@@ -1,7 +1,7 @@
 {
   "maintenance": {
-    "on": false,
-    "message": ""
+    "on": true,
+    "message": "التطبيق متوقف مؤقتًا للصيانة. هنرجع قريب إن شاء الله."
   },
   "latest": {
     "versionCode": 30,
