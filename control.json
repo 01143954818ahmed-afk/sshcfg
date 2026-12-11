@@ -1,0 +1,18 @@
+{
+  "maintenance": {
+    "on": true,
+    "message": ""
+  },
+  "latest": {
+    "versionCode": 24,
+    "versionName": "24.0",
+    "apkUrl": "",
+    "changelog": "",
+    "force": false
+  },
+  "notice": {
+    "id": 1,
+    "title": "",
+    "body": ""
+  }
+}
