@@ -4,15 +4,15 @@
     "message": ""
   },
   "latest": {
-    "versionCode": 28,
-    "versionName": "28.0",
-    "apkUrl": "https://raw.githubusercontent.com/01143954818ahmed-afk/sshcfg/main/AhmedTunnel-v28.apk",
-    "changelog": "شكل جديد للتحديث والإشعارات، وألوان التطبيق.",
+    "versionCode": 29,
+    "versionName": "29.0",
+    "apkUrl": "https://raw.githubusercontent.com/01143954818ahmed-afk/sshcfg/main/AhmedTunnel-v29.apk",
+    "changelog": "إشعارات فورية من Firebase، توصل حتى لو التطبيق مقفول.",
     "force": false
   },
   "notice": {
-    "id": 4,
+    "id": 5,
     "title": "AhmedTunnel",
-    "body": "الإشعارات بقت بشكل جديد. لو وصلتك الرسالة دي يبقى كل حاجة تمام."
+    "body": "الإشعارات بقت فورية."
   }
 }
