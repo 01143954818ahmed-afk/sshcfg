@@ -1,13 +1,13 @@
 {
   "maintenance": {
-    "on": false,
-    "message": ""
+    "on": true,
+    "message": "التطبيق متوقف مؤقتًا للصيانة. هنرجع قريب إن شاء الله."
   },
   "latest": {
-    "versionCode": 29,
-    "versionName": "29.0",
-    "apkUrl": "https://raw.githubusercontent.com/01143954818ahmed-afk/sshcfg/main/AhmedTunnel-v29.apk",
-    "changelog": "Hi",
+    "versionCode": 30,
+    "versionName": "30.0",
+    "apkUrl": "https://raw.githubusercontent.com/01143954818ahmed-afk/sshcfg/main/AhmedTunnel-v30.apk",
+    "changelog": "الصيانة بقت تنزل على التطبيق وهو مفتوح.",
     "force": false
   },
   "notice": {
