@@ -1,18 +1,18 @@
 {
   "maintenance": {
-    "on": true,
+    "on": false,
     "message": ""
   },
   "latest": {
-    "versionCode": 24,
-    "versionName": "24.0",
-    "apkUrl": "",
-    "changelog": "",
-    "force": true
+    "versionCode": 25,
+    "versionName": "25.0",
+    "apkUrl": "https://raw.githubusercontent.com/01143954818ahmed-afk/sshcfg/main/AhmedTunnel-v25.apk",
+    "changelog": "نسخة 25: تجربة التحديث من داخل التطبيق.",
+    "force": false
   },
   "notice": {
-    "id": 9,
-    "title": ".",
-    "body": "لا"
+    "id": 2,
+    "title": "تجربة إشعار",
+    "body": "لو وصلتك الرسالة دي، الإشعارات شغالة تمام."
   }
 }
